@@ -1,4 +1,4 @@
-# Instruction New
+## Instruction New
 Usage:
 
 `NEW (heigth) (width)`
