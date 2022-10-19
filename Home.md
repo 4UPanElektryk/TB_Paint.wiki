@@ -1,9 +1,9 @@
 Welcome to the TB_Paint wiki!
 
 Current Instructions:
-* [LOAD](InstLoad)
+* [LOAD](Instruction-LOAD)
 * [NEW](Instruction-NEW)
-* [REP](InstReplace)
-* [SAVE](InstSave)
-* [SET](InstSet)
-* [SEL](InstSelect)
+* [REP](Instruction-REP)
+* [SAVE](Instruction-SAVE)
+* [SET](Instruction-SET)
+* [SEL](Instruction-SEL)
