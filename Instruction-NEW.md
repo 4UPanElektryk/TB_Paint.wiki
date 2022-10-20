@@ -4,6 +4,6 @@ Usage:
 
 `NEW (heigth) (width)`
 
-Example
+Examples:
 
 `NEW 1080 1920`
