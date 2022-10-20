@@ -4,6 +4,6 @@ Usage:
 
 `LOAD (path)`
 
-Example
+Examples:
 
 `LOAD img.png`
