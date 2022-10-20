@@ -5,6 +5,6 @@ Current Instructions:
 * [NEW](Instruction-NEW)
 * [REP](Instruction-REP)
 * [SAVE](Instruction-SAVE)
+* [SCL](Instruction-SCL)
 * [SEL](Instruction-SEL)
 * [SET](Instruction-SET)
-* [SCL](Instruction-SCL)
