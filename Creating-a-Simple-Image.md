@@ -10,8 +10,15 @@ You can edit the image using instructions listed on this wiki.
 Example Instructions creating a green squere:
 
 ```
+// creating new canvas
 NEW 512 512
+// selecting the whole canvas
 SEL 0 0 511 511
+// seting the color to green
 SET #00ff00
+// saving the image
 SAVE green_squere.png
 ```
+This Image should be generated:
+![green_squere](https://user-images.githubusercontent.com/80508394/196923041-732f9b01-1992-4a5d-bf1e-5370b1638100.png)
+
