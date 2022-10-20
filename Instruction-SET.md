@@ -5,6 +5,6 @@ Usage:
 
 `SET (color)`
 
-Example
+Examples:
 
 `SET #000000`
