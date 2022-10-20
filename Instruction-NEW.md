@@ -1,4 +1,5 @@
 ## Instruction New
+Allows you to create a new empty image
 Usage:
 
 `NEW (heigth) (width)`
