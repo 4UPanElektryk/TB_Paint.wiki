@@ -5,6 +5,6 @@ Usage:
 
 `REP (From) (To)`
 
-Example
+Examples:
 
 `REP #000000 #fffffff`
