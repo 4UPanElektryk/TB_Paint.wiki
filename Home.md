@@ -7,3 +7,4 @@ Current Instructions:
 * [SAVE](Instruction-SAVE)
 * [SEL](Instruction-SEL)
 * [SET](Instruction-SET)
+* [SCL](Instruction-SCL)
