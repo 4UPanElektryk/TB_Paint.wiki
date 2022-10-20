@@ -9,9 +9,9 @@ And then Open the file in editor of your choice.
 You can edit the image using instructions listed on this wiki.
 Example Instructions creating a green squere:
 
-`
+```
 NEW 512 512
 SEL 0 0 511 511
 SET #00ff00
 SAVE green_squere.png
-`
+```
