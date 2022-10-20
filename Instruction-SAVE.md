@@ -5,6 +5,6 @@ Usage:
 
 `SAVE (Path)`
 
-Example
+Examples:
 
 `SAVE img.png`
