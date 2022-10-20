@@ -1,4 +1,4 @@
-## Instruction New
+## Instruction REP
 Allows you to replace a color with diffrent color using Hex values
 
 Usage:
