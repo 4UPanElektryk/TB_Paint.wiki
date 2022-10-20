@@ -1,4 +1,4 @@
-## Instruction New
+## Instruction Save
 Allows you to save the image
 
 Usage:
