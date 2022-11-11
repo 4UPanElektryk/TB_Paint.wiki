@@ -10,3 +10,12 @@ SET #00ff00
 SAVE green_squere.png
 ```
 
+```PS
+.\TB_PaintCompactor_x64.exe .\h.inst
+```
+Generated output should be an `h.cins`
+Content should be
+
+
+
+
